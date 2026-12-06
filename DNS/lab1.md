@@ -1,4 +1,4 @@
-![LKNOG Logo](../../assets/lknog-logo.png)
+![LKNOG Logo](/assets/lknog-logo.png)
 
 # LKNOG10 DNSSEC Workshop – Colombo, Sri Lanka
 
