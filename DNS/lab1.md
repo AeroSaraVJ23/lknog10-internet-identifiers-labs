@@ -1,8 +1,8 @@
 ![LKNOG Logo](/assets/lknog-logo.png)
 
-# LKNOG10 DNSSEC Workshop – Colombo, Sri Lanka
+# LKNOG10 Internet Identifiers Workshop – Colombo, Sri Lanka
 
-**Facilitator:** Champika Wijayatunga
+**Facilitator:** Mr. Champika Wijayatunga
 
 # Lab 01: Introduction to Domain Information Groper (`dig`)
 
@@ -24,7 +24,7 @@ By completing this lab, participants will be able to:
 2. Retrieve and examine different DNS resource records.
 3. Understand and interpret the different sections of `dig` output.
 4. Identify common DNS configuration and resolution issues.
-5. Retrieve and examine DNSSEC-related resource records.
+
 
 ## 3. Command-Line Conventions
 
@@ -537,7 +537,7 @@ Explore the following resources to develop a deeper understanding of DNS and DNS
 
 ## Acknowledgements
 
-This lab is based on the practical DNS training material prepared for the **LKNOG10 DNSSEC Workshop**, conducted in Colombo, Sri Lanka.
+This lab is based on the practical DNS training material prepared for the **LKNOG10 Internet Identifiers Workshop**, conducted in Colombo, Sri Lanka.
 
 **Facilitator:** Champika Wijayatunga
 
