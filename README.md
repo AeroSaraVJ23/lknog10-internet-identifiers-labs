@@ -179,7 +179,7 @@ Special thanks to the instructors, supporting organisations, and the wider LKNOG
 
 ---
 
-**Organised under:** Lanka Network Operators Group (LKNOG10)  
+**Organized under:** Lanka Network Operators Group (LKNOG10)  
 **Workshop:** Managing and Securing Internet Identifiers  
 **Focus:** Internet Infrastructure | DNS | Routing Security | Internet Measurement | Operational Best Practices
 
