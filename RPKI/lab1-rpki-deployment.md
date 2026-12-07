@@ -1,4 +1,4 @@
-![LKNOG Logo](../../assets/lknog-logo.png)
+![LKNOG Logo](../assets/lknog-logo.png)
 # LKNOG10 — RPKI Deployment Virtual Lab
 ## Participant Setup and Access Guide
 
@@ -15,7 +15,6 @@ As part of the LKNOG10 technical training programme, participants will undertake
 
 The lab provides a cloud-based environment in which participants can explore RPKI validators and configure routers to perform RPKI Route Origin Validation (ROV).
 
-The practical session will be conducted by **Tuwan Jaleel**, who will guide participants through the lab activities.
 
 ### Lab objectives
 
@@ -88,7 +87,7 @@ Visit:
 https://academy.apnic.net/virtual-labs
 
 Alternatively, use the website navigation:
-![LKNOG Logo](../../assets/rpki.png)
+![LKNOG Logo](../assets/rpki.png)
 **Learn → Virtual Labs**
 
 ### 3.2 Locate the RPKI Deployment Lab
