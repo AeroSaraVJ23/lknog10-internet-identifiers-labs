@@ -1,4 +1,4 @@
-![LKNOG Logo](../assets/lknog-logo.png)
+![LKNOG Logo](assets/lknog-logo.png)
 # LKNOG10 – Managing and Securing Internet Identifiers
 
 **Internet Identifiers Workshop | Lanka Network Operators Group (LKNOG10)**
