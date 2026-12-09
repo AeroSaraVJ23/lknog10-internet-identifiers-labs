@@ -1,4 +1,4 @@
-![LKNOG Logo](../../assets/lknog-logo.png)
+![LKNOG Logo](../assets/lknog-logo.png)
 
 # Lab Introduction and Environment Setup
 
