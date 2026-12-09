@@ -42,7 +42,7 @@ Each participant must identify their assigned group number before accessing the 
 
 The following screenshot shows the TE Labs landing page, where participants can select their assigned lab environment.
 
-![TE Labs Virtual Lab Landing Page](../../assets/te-labs-landing-page.png)
+![TE Labs Virtual Lab Landing Page](../assets/te-labs-landing-page.png)
 
 *Figure 1: TE Labs virtual lab landing page. Select the numbered environment corresponding to your assigned group.*
 
@@ -127,7 +127,7 @@ Always replace `X` with your assigned group number when working with hostnames a
 
 The following diagram illustrates the network architecture used for each group.
 
-![grpX Network Topology](../../assets/grpX-network-topology.png)
+![grpX Network Topology](../assets/grpX-network-topology.png)
 
 *Figure 2: grpX network topology.*
 
